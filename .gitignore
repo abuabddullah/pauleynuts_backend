@@ -5,3 +5,4 @@ uploads
 winston/error/*
 winston/success/*
 
+config.bat
