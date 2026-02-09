@@ -5,3 +5,4 @@ uploads
 winston/error/*
 winston/success/*
 settings.json
+config.bat
